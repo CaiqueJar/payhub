@@ -1,4 +1,8 @@
-.PHONY: up down sh logs migrate fresh test lint stan
+.PHONY: install up down sh logs migrate fresh test lint stan
+
+install:
+	docker compose exec app composer install
+	docker compose exec app php artisan key:generate
 
 up: 
 	docker compose up -d
