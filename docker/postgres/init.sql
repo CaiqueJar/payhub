@@ -1,0 +1,1 @@
+CREATE DATABASE payhub_test;
