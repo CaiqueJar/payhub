@@ -1,4 +1,5 @@
 # PayHub
+![CI](https://github.com/CaiqueJar/payhub/actions/workflows/ci.yml/badge.svg)
 
 PayHub - payment hub and ERP integration (work in progress)
 
