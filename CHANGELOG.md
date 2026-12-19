@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-19
+
+Project foundation: code standards, Docker environment and continuous integration.
+
 ### Added
 - Laravel application skeleton
 - PHPUnit as the test framework
@@ -17,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Composer scripts for linting (`lint`) and static analysis (`stan`)
 - Infrastructure tests for the PostgreSQL and Redis connections
 - Local setup instructions in the README
+- GitHub Actions CI running lint, static analysis and tests with a minimum coverage of 80%
 
 ### Changed
 - Default database from SQLite to PostgreSQL
